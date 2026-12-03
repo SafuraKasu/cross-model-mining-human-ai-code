@@ -23,7 +23,6 @@ The notebook downloads it; it is not stored in this repository.
 | `DSAI_4102_HumanVsAI_Code_final.ipynb` | Full analysis, with the optional prototype as the last section |
 | `src/feature_engineering.py` | The 15-feature extractor (also written by the notebook) |
 | `prototype/engine.py` | Rules of the optional review assistant (also written by the notebook) |
-| `data/` | Result tables written by the notebook |
 | `requirements.txt` | Python packages |
 
 ## Running it
